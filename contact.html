@@ -35,7 +35,7 @@
         class="fixed w-full z-50 transition-all duration-300 bg-gradient-to-b from-white/80 to-transparent text-white py-6">
         <div class="container mx-auto px-6 flex justify-between items-center">
             <a href="index.html" class="flex items-center">
-                <img src="Assets/Images/logo.webp" alt="Bituminium" class="h-8 w-auto object-contain">
+                <img src="Assets/Images/logo.png" alt="Bituminium" class="h-8 w-auto object-contain">
             </a>
 
             <!-- Desktop Menu -->
@@ -177,7 +177,7 @@
                 </div>
 
                 <!-- Right Column: Contact Form -->
-                <div class="lg:w-7/12 fade-in-section" style="animation-delay: 0.2s;">
+                <div id="formularz" class="lg:w-7/12 fade-in-section" style="animation-delay: 0.2s; scroll-margin-top: 6rem;">
                     <div class="bg-white p-8 md:p-10 rounded-2xl shadow-xl border border-gray-100 h-full">
                         <h2 class="text-3xl font-bold text-brand-black mb-2">Wyślij wiadomość</h2>
                         <p class="text-gray-500 mb-8">Wypełnij formularz, a zapytanie trafi bezpośrednio do wybranego
@@ -215,7 +215,7 @@
                                 <label class="block text-sm font-semibold text-gray-700 mb-2">Temat wiadomości (Wybierz
                                     dział) <span class="text-brand-red">*</span></label>
                                 <div class="relative">
-                                    <select required
+                                    <select id="contact-subject" required
                                         class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:border-brand-red focus:bg-white focus:ring-2 focus:ring-brand-red/20 transition appearance-none cursor-pointer">
                                         <option value="" disabled selected>Rozwiń i wybierz temat...</option>
                                         <option value="inwestor">Inwestor (Biuro Obsługi Klienta)</option>
@@ -239,7 +239,7 @@
                             <div class="mb-6">
                                 <label class="block text-sm font-semibold text-gray-700 mb-2">Treść wiadomości <span
                                         class="text-brand-red">*</span></label>
-                                <textarea required rows="5"
+                                <textarea id="contact-message" required rows="5"
                                     class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:border-brand-red focus:bg-white focus:ring-2 focus:ring-brand-red/20 transition resize-y"
                                     placeholder="Napisz w czym możemy pomóc. Jeśli dotyczy inwestycji, podaj lokalizację (np. Gdańsk, Wejherowo)..."></textarea>
                             </div>
@@ -318,7 +318,7 @@
                     <!-- Default load is Siedziba -->
                     <iframe id="gmap-iframe" width="100%" height="100%" frameborder="0" scrolling="no" marginheight="0"
                         marginwidth="0"
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2319.431039445592!2d17.937869077022!3d54.455329091171784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46fdeb194b672c1f%3A0x692cefb32642af0f!2sBITUMINIUM%20SP%20Z%20O%20O!5e0!3m2!1spl!2spl!4v1772014446381!5m2!1spl!2spl"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13916.586236673552!2d17.937869077022!3d54.455329091171784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46fdeb194b672c1f%3A0x692cefb32642af0f!2sBITUMINIUM%20SP%20Z%20O%20O!5e0!3m2!1spl!2spl!4v1772014446381!5m2!1spl!2spl"
                         style="border:0;" allowfullscreen="" loading="lazy"
                         class="transition-opacity duration-300"></iframe>
                 </div>

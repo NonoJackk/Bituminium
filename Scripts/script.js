@@ -130,7 +130,7 @@ function calculateTonnage() {
         const messageTemplate = `Dzień dobry,\n\nProszę o wycenę zamówienia z transportem na plac budowy:\nRodzaj materiału: ${materialName}\nSzacowana ilość: ${totalWeight.toFixed(1)} ton (Wyliczenia dla metrażu: ${length}m x ${width}m o grubości ${depthCm}cm).\n\nDokładny adres dostawy: [Wpisz adres]`;
 
         // Generowanie URI z zakodowaną wiadomością
-        orderBtn.href = `contact.html?subject=Zamowienie%20Kruszywa&message=${encodeURIComponent(messageTemplate)}`;
+        orderBtn.href = `contact.html?subject=Zamowienie%20Kruszywa&message=${encodeURIComponent(messageTemplate)}#formularz`;
     } else {
         alert('Aby wykonać obliczenia, wypełnij proszę wszystkie wymiary: długość, szerokość oraz grubość.');
     }
@@ -171,12 +171,61 @@ function initProgressBars() {
     progressBars.forEach(bar => progressObserver.observe(bar));
 }
 
+// 8. Dopasowanie wysokości kafelka CTA w gallery.html na urządzeniach mobilnych
+function syncCtaCardHeight() {
+    const ctaCard = document.querySelector('.portfolio-grid .cta-card');
+    const refCard = document.querySelector('.portfolio-grid .portfolio-item:not(.cta-card)');
+    if (!ctaCard || !refCard) return;
+
+    ctaCard.style.height = '';
+    if (window.innerWidth < 768) {
+        ctaCard.style.height = `${refCard.offsetHeight}px`;
+    }
+}
+
+// 9. Wypełnianie formularza kontaktowego na podstawie parametrów URL
+function initContactFormFromParams() {
+    const subjectSelect = document.getElementById('contact-subject');
+    const messageTextarea = document.getElementById('contact-message');
+    if (!subjectSelect && !messageTextarea) return;
+
+    const params = new URLSearchParams(window.location.search);
+
+    if (subjectSelect && params.has('subject')) {
+        const subjectParam = params.get('subject');
+        const subjectMap = {
+            'Zamowienie Kruszywa': 'zakup_kruszyw',
+            'Wycena Usług Układania': 'usluga_ukladania'
+        };
+        const resolvedValue = subjectMap[subjectParam] || subjectParam;
+        const hasMatchingOption = Array.from(subjectSelect.options).some(
+            (opt) => opt.value === resolvedValue && !opt.disabled
+        );
+        if (hasMatchingOption) {
+            subjectSelect.value = resolvedValue;
+        }
+    }
+
+    if (messageTextarea && params.has('message')) {
+        messageTextarea.value = params.get('message');
+    }
+}
+
 // Inicjalizacja: sprawdzamy stan dokumentu
 if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initProgressBars);
+    document.addEventListener('DOMContentLoaded', () => {
+        initProgressBars();
+        syncCtaCardHeight();
+        initContactFormFromParams();
+    });
 } else {
     initProgressBars();
+    syncCtaCardHeight();
+    initContactFormFromParams();
 }
+
+window.addEventListener('load', syncCtaCardHeight);
+window.addEventListener('resize', syncCtaCardHeight);
 
 
 

@@ -34,7 +34,7 @@
         class="fixed w-full z-50 transition-all duration-300 bg-gradient-to-b from-white/80 to-transparent text-white py-6">
         <div class="container mx-auto px-6 flex justify-between items-center">
             <a href="index.html" class="flex items-center">
-                <img src="Assets/Images/logo.webp" alt="Bituminium" class="h-8 w-auto object-contain">
+                <img src="Assets/Images/logo.png" alt="Bituminium" class="h-8 w-auto object-contain">
             </a>
 
             <!-- Desktop Menu -->
@@ -77,7 +77,8 @@
         class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 flex items-center justify-center text-center px-6 overflow-hidden bg-brand-black">
         <!-- Background Image with Overlay -->
         <div class="absolute inset-0 w-full h-full z-0">
-            <img src="Assets/Images/about_hero.webp" alt="Budowa drogi" class="object-cover w-full h-full opacity-40">
+            <img src="Assets/Images/onas_tlo.webp" alt="Budowa drogi" class="object-cover w-full h-full opacity-40"
+                style="object-position: center 28%;">
             <div class="absolute inset-0 bg-gradient-to-t from-brand-black via-brand-black/60 to-transparent z-10">
             </div>
         </div>
@@ -96,15 +97,30 @@
         </div>
     </header>
 
-    <!-- Prezentacja Wideo (Dynamic Video Section) -->
+    <!-- =========================================================================
+         SEKCJA UKRYTA: PREZENTACJA WIDEO (Dynamic Video Section)
+         Powód: Materiał wideo prezentacji firmy nie jest jeszcze gotowy.
+
+         INSTRUKCJA PRZYWRÓCENIA SEKCJI I PODMIANY WIDEO:
+         1. Usuń otwierający znacznik komentarza HTML znajdujący się bezpośrednio
+            nad tagiem <section ...> poniżej oraz zamykający znacznik pod </section>.
+         2. W atrybucie onclick="loadVideo(this, 'TUTAJ_LINK_LUB_SCIEZKA')" podmień
+            obecny adres na docelowy link do wideo (np. link embed z YouTube:
+            'https://www.youtube.com/embed/ID_FILMU?autoplay=1&rel=0' lub ścieżkę
+            do pliku wideo).
+         3. Opcjonalnie podmień miniaturkę wideo w tagu <img src="Assets/Images/...">
+            (obecnie: Assets/Images/robotnik.jpg).
+         ========================================================================= -->
+    <!--
     <section class="py-16 bg-brand-black border-b border-gray-800 relative z-30 -mt-10">
         <div class="container mx-auto px-6">
             <div
                 class="max-w-5xl mx-auto bg-white/5 p-2 md:p-4 rounded-2xl shadow-2xl backdrop-blur-sm border border-white/10">
-                <!-- 16:9 Responsive Video Container with Thumbnail -->
+                [16:9 Responsive Video Container with Thumbnail]
+                [WSTAW LINK/ŚCIEŻKĘ DO WIDEO W ATRYBUCIE onclick PONIŻEJ]
                 <div class="relative w-full overflow-hidden rounded-xl pt-[56.25%] bg-black cursor-pointer group"
-                    onclick="loadVideo(this, 'https://www.youtube.com/embed/Pn28L7iglq0?si=2M1fNhFMRbNWjiaP?autoplay=1&rel=0')">
-                    <img src="Assets/Images/about_video.webp" alt="Miniaturka wideo korporacyjnego"
+                    onclick="loadVideo(this, 'https://www.youtube.com/embed/Pn28L7iglq0?si=2M1fNhFMRbNWjiaP&autoplay=1&rel=0')">
+                    <img src="Assets/Images/robotnik.jpg" alt="Miniaturka wideo korporacyjnego"
                         class="absolute top-0 left-0 w-full h-full object-cover opacity-70 group-hover:opacity-50 transition duration-500 group-hover:scale-105">
 
                     <div class="absolute inset-0 flex items-center justify-center z-10">
@@ -119,6 +135,8 @@
                 • Ciągła produkcja • Pełen profesjonalizm</p>
         </div>
     </section>
+    -->
+    <!-- ==================== KONIEC UKRYTEJ SEKCJI: PREZENTACJA WIDEO ==================== -->
 
     <!-- Misja i Cel -->
     <section class="py-20 bg-white">
@@ -127,9 +145,10 @@
                 <!-- Wizualizacja -->
                 <div class="lg:w-1/2 w-full fade-in-section">
                     <div class="relative">
-                        <img src="Assets/Images/about_mission.webp"
+                        <img src="Assets/Images/onas_misja.webp"
                             alt="Wizja i planowanie inwestycji"
-                            class="rounded-lg shadow-2xl w-full object-cover h-[500px]">
+                            class="rounded-lg shadow-2xl w-full object-cover h-[500px]"
+                            style="object-position: center 10%;">
                         <div
                             class="absolute -bottom-8 -right-8 w-48 h-48 bg-gray-100 rounded-lg -z-10 hidden md:block border-4 border-brand-red/20">
                         </div>
@@ -183,9 +202,9 @@
 
     <!-- Ekologia i Recykling (Wizualnie Odświeżona) -->
     <section class="py-24 relative overflow-hidden bg-brand-black">
-        <!-- Parallax Background -->
+        <!-- Parallax Background: eco.jpg -->
         <div class="absolute inset-0 z-0 pointer-events-none"
-            style="background-image: url('Assets/Images/about_eco_background.webp'); background-attachment: fixed; background-size: cover; background-position: center; background-repeat: no-repeat; opacity: 1;">
+            style="background-image: url('Assets/Images/green_background.webp'); background-attachment: fixed; background-size: cover; background-position: center; background-repeat: no-repeat; opacity: 1;">
         </div>
 
         <!-- Overlay dla czytelności z lekkim zielonym zafarbem -->
@@ -197,7 +216,7 @@
                 <div class="lg:w-1/2 w-full fade-in-section">
                     <div class="relative group">
                         <!-- Nowe zdjęcie: Maszyny ekologiczne (Unsplash) -->
-                        <img src="Assets/Images/about_eco.webp" alt="Nowoczesne i ekologiczne maszyny drogowe"
+                        <img src="Assets/Images/flota_recykler.webp" alt="Nowoczesne i ekologiczne maszyny drogowe"
                             class="rounded-3xl shadow-2xl w-full object-cover h-[500px] border-8 border-white transform group-hover:scale-[1.03] transition duration-700">
 
                         <!-- Overlay informacyjny -->
@@ -278,7 +297,7 @@
     <section class="py-20 relative bg-brand-black overflow-hidden text-white">
         <!-- Tło -->
         <div class="absolute inset-0 z-0 opacity-20 pointer-events-none">
-            <img src="Assets/Images/about_lab_background.webp"
+            <img src="Assets/Images/asfalt.webp"
                 class="w-full h-full object-cover mix-blend-overlay" alt="Laboratorium badawcze">
             <div class="absolute inset-0 bg-gradient-to-r from-brand-black via-brand-black to-transparent"></div>
         </div>
@@ -341,19 +360,19 @@
                     <div class="grid grid-cols-2 gap-4 sm:gap-6 items-center">
                         <!-- Lewa kolumna (obniżona) -->
                         <div class="flex flex-col gap-4 sm:gap-6 pt-8 sm:pt-12">
-                            <img src="Assets/Images/about_lab1.webp"
+                            <img src="Assets/Images/PG_1.webp"
                                 alt="Praca w laboratorium"
                                 class="rounded-2xl shadow-2xl h-40 sm:h-56 object-cover w-full border border-white/10 transition-transform duration-500 hover:scale-105">
-                            <img src="Assets/Images/about_lab2.webp"
+                            <img src="Assets/Images/PG_2.webp"
                                 alt="Badania laboratoryjne"
                                 class="rounded-2xl shadow-2xl h-48 sm:h-64 object-cover w-full border border-white/10 transition-transform duration-500 hover:scale-105">
                         </div>
                         <!-- Prawa kolumna (podniesiona) -->
                         <div class="flex flex-col gap-4 sm:gap-6 pb-8 sm:pb-12">
-                            <img src="Assets/Images/about_lab3.webp"
+                            <img src="Assets/Images/PG_3.webp"
                                 alt="Sprzęt pomiarowy"
                                 class="rounded-2xl shadow-2xl h-48 sm:h-64 object-cover w-full border border-white/10 transition-transform duration-500 hover:scale-105">
-                            <img src="Assets/Images/about_lab4.webp"
+                            <img src="Assets/Images/PG_4.webp"
                                 alt="Analiza danych na PG"
                                 class="rounded-2xl shadow-2xl h-40 sm:h-56 object-cover w-full border border-white/10 transition-transform duration-500 hover:scale-105">
                         </div>
@@ -474,13 +493,34 @@
                 </p>
             </div>
 
+            <!-- =========================================================================
+                 FLOTA MASZYN - OPCJA WIDEO TYMCZASOWO WYŁĄCZONA
+                 Powód: Nagrania wideo nie są jeszcze gotowe dla wszystkich maszyn.
+                 Obecnie w kartach poniżej wyświetlane jest samo zdjęcie.
+
+                 INSTRUKCJA ODBLOKOWANIA WIDEO DLA WYBRANEJ MASZYNY:
+                 1. W karcie konkretnej maszyny zakomentuj lub usuń blok "WERSJA ZE ZDJĘCIEM".
+                 2. Odkomentuj blok "WERSJA Z WIDEO" (usuń otaczające go znaki komentarza).
+                 3. W atrybucie onclick="loadVideo(this, 'TUTAJ_LINK_LUB_SCIEZKA')" podmień
+                    adres na docelowy link do wideo (np. link embed z YouTube:
+                    'https://www.youtube.com/embed/ID_FILMU?autoplay=1&rel=0' lub ścieżkę
+                    do pliku wideo).
+                 4. Opcjonalnie podmień ścieżkę zdjęcia/miniaturki w tagu <img src="...">.
+                 ========================================================================= -->
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
 
-                <!-- Video Item 1 -->
+                <!-- Item 1: Rozkładarki Dynapac -->
                 <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-lg border border-gray-100 fade-in-section">
+                    <!-- WERSJA ZE ZDJĘCIEM (aktywna) - usuń/zakomentuj po włączeniu wideo -->
+                    <div class="relative w-full overflow-hidden pt-[56.25%] bg-gray-900 group">
+                        <img src="Assets/Images/flota_rozkladarka.webp" alt="Rozściełacz Vögele"
+                            class="absolute top-0 left-0 w-full h-full object-cover transition duration-500 group-hover:scale-105">
+                    </div>
+                    <!-- WERSJA Z WIDEO (ukryta) - odkomentuj i podmień link w onclick="loadVideo(this, 'TUTAJ_LINK')" -->
+                    <!--
                     <div class="relative w-full overflow-hidden pt-[56.25%] bg-black cursor-pointer group"
                         onclick="loadVideo(this, 'https://www.youtube.com/embed/Pn28L7iglq0?si=2M1fNhFMRbNWjiaP')">
-                        <img src="Assets/Images/about_rozkladarka.webp" alt="Rozściełacz Vögele"
+                        <img src="Assets/Images/asfaltowka.jpg" alt="Rozściełacz Vögele"
                             class="absolute top-0 left-0 w-full h-full object-cover opacity-80 group-hover:opacity-60 transition duration-500 group-hover:scale-105">
                         <div class="absolute inset-0 flex items-center justify-center z-10">
                             <div
@@ -489,6 +529,7 @@
                             </div>
                         </div>
                     </div>
+                    -->
                     <div class="p-6">
                         <div class="flex justify-between items-start mb-3">
                             <h3 class="text-xl font-bold text-brand-black">Rozkładarki Dynapac</h3>
@@ -502,12 +543,19 @@
                     </div>
                 </div>
 
-                <!-- Video Item 2 -->
+                <!-- Item 2: Ciężkie walce Dynapac -->
                 <div
                     class="bg-gray-50 rounded-2xl overflow-hidden shadow-lg border border-gray-100 fade-in-section delay-100">
+                    <!-- WERSJA ZE ZDJĘCIEM (aktywna) - usuń/zakomentuj po włączeniu wideo -->
+                    <div class="relative w-full overflow-hidden pt-[56.25%] bg-gray-900 group">
+                        <img src="Assets/Images/flota_walec.webp" alt="Walec drogowy"
+                            class="absolute top-0 left-0 w-full h-full object-cover transition duration-500 group-hover:scale-105">
+                    </div>
+                    <!-- WERSJA Z WIDEO (ukryta) - odkomentuj i podmień link w onclick="loadVideo(this, 'TUTAJ_LINK')" -->
+                    <!--
                     <div class="relative w-full overflow-hidden pt-[56.25%] bg-black cursor-pointer group"
                         onclick="loadVideo(this, 'https://www.youtube.com/embed/Pn28L7iglq0?si=2M1fNhFMRbNWjiaP')">
-                        <img src="Assets/Images/about_walec.webp" alt="Walec drogowy"
+                        <img src="Assets/Images/walec.jpg" alt="Walec drogowy"
                             class="absolute top-0 left-0 w-full h-full object-cover opacity-80 group-hover:opacity-60 transition duration-500 group-hover:scale-105">
                         <div class="absolute inset-0 flex items-center justify-center z-10">
                             <div
@@ -516,6 +564,7 @@
                             </div>
                         </div>
                     </div>
+                    -->
                     <div class="p-6">
                         <div class="flex justify-between items-start mb-3">
                             <h3 class="text-xl font-bold text-brand-black">Ciężkie walce Dynapac</h3>
@@ -529,11 +578,18 @@
                     </div>
                 </div>
 
-                <!-- Video Item 3 -->
+                <!-- Item 3: Wysokowydajne Frezarki Wirtgen -->
                 <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-lg border border-gray-100 fade-in-section">
+                    <!-- WERSJA ZE ZDJĘCIEM (aktywna) - usuń/zakomentuj po włączeniu wideo -->
+                    <div class="relative w-full overflow-hidden pt-[56.25%] bg-gray-900 group">
+                        <img src="Assets/Images/flota_frezarka.webp" alt="Frezarka drogowa"
+                            class="absolute top-0 left-0 w-full h-full object-cover transition duration-500 group-hover:scale-105">
+                    </div>
+                    <!-- WERSJA Z WIDEO (ukryta) - odkomentuj i podmień link w onclick="loadVideo(this, 'TUTAJ_LINK')" -->
+                    <!--
                     <div class="relative w-full overflow-hidden pt-[56.25%] bg-black cursor-pointer group"
                         onclick="loadVideo(this, 'https://www.youtube.com/embed/Pn28L7iglq0?si=2M1fNhFMRbNWjiaP')">
-                        <img src="Assets/Images/about_frezarka.webp " alt="Frezarka drogowa"
+                        <img src="Assets/Images/wywrotka.jpg" alt="Frezarka drogowa"
                             class="absolute top-0 left-0 w-full h-full object-cover opacity-80 group-hover:opacity-60 transition duration-500 group-hover:scale-105">
                         <div class="absolute inset-0 flex items-center justify-center z-10">
                             <div
@@ -542,6 +598,7 @@
                             </div>
                         </div>
                     </div>
+                    -->
                     <div class="p-6">
                         <div class="flex justify-between items-start mb-3">
                             <h3 class="text-xl font-bold text-brand-black">Wysokowydajne Frezarki Wirtgen</h3>
@@ -556,11 +613,18 @@
                     </div>
                 </div>
 
-                <!-- Video Item 4 -->
+                <!-- Item 4: Recykler do asfaltu Bagela -->
                 <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-lg border border-gray-100 fade-in-section">
+                    <!-- WERSJA ZE ZDJĘCIEM (aktywna) - usuń/zakomentuj po włączeniu wideo -->
+                    <div class="relative w-full overflow-hidden pt-[56.25%] bg-gray-900 group">
+                        <img src="Assets/Images/flota_recykler.webp" alt="Frezarka drogowa"
+                            class="absolute top-0 left-0 w-full h-full object-cover transition duration-500 group-hover:scale-105">
+                    </div>
+                    <!-- WERSJA Z WIDEO (ukryta) - odkomentuj i podmień link w onclick="loadVideo(this, 'TUTAJ_LINK')" -->
+                    <!--
                     <div class="relative w-full overflow-hidden pt-[56.25%] bg-black cursor-pointer group"
                         onclick="loadVideo(this, 'https://www.youtube.com/embed/Pn28L7iglq0?si=2M1fNhFMRbNWjiaP')">
-                        <img src="Assets/Images/about_recykler.webp" alt="Frezarka drogowa"
+                        <img src="Assets/Images/wywrotka.jpg" alt="Frezarka drogowa"
                             class="absolute top-0 left-0 w-full h-full object-cover opacity-80 group-hover:opacity-60 transition duration-500 group-hover:scale-105">
                         <div class="absolute inset-0 flex items-center justify-center z-10">
                             <div
@@ -569,6 +633,7 @@
                             </div>
                         </div>
                     </div>
+                    -->
                     <div class="p-6">
                         <div class="flex justify-between items-start mb-3">
                             <h3 class="text-xl font-bold text-brand-black">Recykler do asfaltu Bagela</h3>
@@ -583,11 +648,18 @@
                     </div>
                 </div>
 
-                <!-- Video Item 5 -->
+                <!-- Item 5: Termos do asfaltu Strassmayr -->
                 <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-lg border border-gray-100 fade-in-section">
+                    <!-- WERSJA ZE ZDJĘCIEM (aktywna) - usuń/zakomentuj po włączeniu wideo -->
+                    <div class="relative w-full overflow-hidden pt-[56.25%] bg-gray-900 group">
+                        <img src="Assets/Images/flota_termos.webp" alt="Frezarka drogowa"
+                            class="absolute top-0 left-0 w-full h-full object-cover transition duration-500 group-hover:scale-105">
+                    </div>
+                    <!-- WERSJA Z WIDEO (ukryta) - odkomentuj i podmień link w onclick="loadVideo(this, 'TUTAJ_LINK')" -->
+                    <!--
                     <div class="relative w-full overflow-hidden pt-[56.25%] bg-black cursor-pointer group"
                         onclick="loadVideo(this, 'https://www.youtube.com/embed/Pn28L7iglq0?si=2M1fNhFMRbNWjiaP')">
-                        <img src="Assets/Images/about_termos.webp" alt="Frezarka drogowa"
+                        <img src="Assets/Images/wywrotka.jpg" alt="Frezarka drogowa"
                             class="absolute top-0 left-0 w-full h-full object-cover opacity-80 group-hover:opacity-60 transition duration-500 group-hover:scale-105">
                         <div class="absolute inset-0 flex items-center justify-center z-10">
                             <div
@@ -596,6 +668,7 @@
                             </div>
                         </div>
                     </div>
+                    -->
                     <div class="p-6">
                         <div class="flex justify-between items-start mb-3">
                             <h3 class="text-xl font-bold text-brand-black">Termos do asfaltu Strassmayr</h3>
@@ -610,11 +683,18 @@
                     </div>
                 </div>
 
-                <!-- Video Item 6 -->
+                <!-- Item 6: Skrapiarka emulsji Hydrog -->
                 <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-lg border border-gray-100 fade-in-section">
+                    <!-- WERSJA ZE ZDJĘCIEM (aktywna) - usuń/zakomentuj po włączeniu wideo -->
+                    <div class="relative w-full overflow-hidden pt-[56.25%] bg-gray-900 group">
+                        <img src="Assets/Images/flota_skrapiarka.webp" alt="Frezarka drogowa"
+                            class="absolute top-0 left-0 w-full h-full object-cover transition duration-500 group-hover:scale-105">
+                    </div>
+                    <!-- WERSJA Z WIDEO (ukryta) - odkomentuj i podmień link w onclick="loadVideo(this, 'TUTAJ_LINK')" -->
+                    <!--
                     <div class="relative w-full overflow-hidden pt-[56.25%] bg-black cursor-pointer group"
                         onclick="loadVideo(this, 'https://www.youtube.com/embed/Pn28L7iglq0?si=2M1fNhFMRbNWjiaP')">
-                        <img src="Assets/Images/about_skrapiarka.webp" alt="Frezarka drogowa"
+                        <img src="Assets/Images/wywrotka.jpg" alt="Frezarka drogowa"
                             class="absolute top-0 left-0 w-full h-full object-cover opacity-80 group-hover:opacity-60 transition duration-500 group-hover:scale-105">
                         <div class="absolute inset-0 flex items-center justify-center z-10">
                             <div
@@ -623,6 +703,7 @@
                             </div>
                         </div>
                     </div>
+                    -->
                     <div class="p-6">
                         <div class="flex justify-between items-start mb-3">
                             <h3 class="text-xl font-bold text-brand-black">Skrapiarka emulsji Hydrog</h3>
@@ -637,11 +718,18 @@
                     </div>
                 </div>
 
-                <!-- Video Item 7 -->
+                <!-- Item 7: Koparko-ładowarki CAT -->
                 <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-lg border border-gray-100 fade-in-section">
+                    <!-- WERSJA ZE ZDJĘCIEM (aktywna) - usuń/zakomentuj po włączeniu wideo -->
+                    <div class="relative w-full overflow-hidden pt-[56.25%] bg-gray-900 group">
+                        <img src="Assets/Images/flota_koparka.webp" alt="Frezarka drogowa"
+                            class="absolute top-0 left-0 w-full h-full object-cover transition duration-500 group-hover:scale-105">
+                    </div>
+                    <!-- WERSJA Z WIDEO (ukryta) - odkomentuj i podmień link w onclick="loadVideo(this, 'TUTAJ_LINK')" -->
+                    <!--
                     <div class="relative w-full overflow-hidden pt-[56.25%] bg-black cursor-pointer group"
                         onclick="loadVideo(this, 'https://www.youtube.com/embed/Pn28L7iglq0?si=2M1fNhFMRbNWjiaP')">
-                        <img src="Assets/Images/about_koparka.webp" alt="Frezarka drogowa"
+                        <img src="Assets/Images/wywrotka.jpg" alt="Frezarka drogowa"
                             class="absolute top-0 left-0 w-full h-full object-cover opacity-80 group-hover:opacity-60 transition duration-500 group-hover:scale-105">
                         <div class="absolute inset-0 flex items-center justify-center z-10">
                             <div
@@ -650,6 +738,7 @@
                             </div>
                         </div>
                     </div>
+                    -->
                     <div class="p-6">
                         <div class="flex justify-between items-start mb-3">
                             <h3 class="text-xl font-bold text-brand-black">Koparko-ładowarki CAT</h3>
@@ -668,7 +757,7 @@
                 <div
                     class="bg-gray-50 rounded-2xl overflow-hidden shadow-lg border border-gray-100 fade-in-section delay-100 flex flex-col">
                     <div class="relative h-full min-h-[250px] overflow-hidden group">
-                        <img src="Assets/Images/about_otoczarnia.webp" alt="Otaczarnia mas bitumicznych"
+                        <img src="Assets/Images/otaczarnia.webp" alt="Otaczarnia mas bitumicznych"
                             class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-6">
                             <div class="text-white">
@@ -693,7 +782,7 @@
     <section class="py-20 relative bg-brand-black text-white overflow-hidden">
         <!-- Tło Teksturowe -->
         <div class="absolute inset-0 z-0 opacity-10 pointer-events-none">
-            <img src="Assets/Images/about_service_background.webp"
+            <img src="Assets/Images/asfalt.webp"
                 class="w-full h-full object-cover grayscale" alt="Tekstura asfaltu">
         </div>
 
@@ -716,7 +805,7 @@
                 <div
                     class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden hover:bg-white/10 transition duration-300 fade-in-section group">
                     <div class="h-48 overflow-hidden relative">
-                        <img src="Assets/Images/about_service_asfalt.webp"
+                        <img src="Assets/Images/roboty_bitumiczne.webp"
                             alt="Układanie nawierzchni asfaltowej"
                             class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
                     </div>
@@ -735,7 +824,7 @@
                 <div
                     class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden hover:bg-white/10 transition duration-300 fade-in-section delay-100 group">
                     <div class="h-48 overflow-hidden relative">
-                        <img src="Assets/Images/about_service_beton.webp"
+                        <img src="Assets/Images/roboty_betonowe.webp"
                             alt="Wylewanie betonu towarowego"
                             class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
                     </div>
@@ -770,7 +859,7 @@
                 <!-- Wizualizacja -->
                 <div class="lg:w-1/2 w-full fade-in-section">
                     <div class="relative">
-                        <img src="Assets/Images/about_kruszywa.webp"
+                        <img src="Assets/Images/kopalnie.webp"
                             alt="Wydobycie kruszyw i praca ładowarki"
                             class="rounded-lg shadow-2xl w-full object-cover h-[450px]">
                         <div
@@ -832,7 +921,7 @@
                 <div
                     class="flex flex-col items-center md:items-start text-center md:text-left md:border-r border-gray-800 md:pr-8">
                     <a href="index.html" class="inline-block mb-2 bg-white rounded-lg p-2">
-                        <img src="Assets/Images/logo.webp" alt="Bituminium Sp. z o. o."
+                        <img src="Assets/Images/logo.png" alt="Bituminium Sp. z o. o."
                             class="h-8 w-auto object-contain">
                     </a>
                     <p class="text-gray-500 text-sm mb-6">Jakość. Technologia. Zaufanie.</p>

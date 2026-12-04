@@ -1,8 +1,8 @@
 // Dane do podmieniania na mapce google
 const mapUrls = {
-    'siedziba': 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2319.431039445592!2d17.937869077022!3d54.455329091171784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46fdeb194b672c1f%3A0x692cefb32642af0f!2sBITUMINIUM%20SP%20Z%20O%20O!5e0!3m2!1spl!2spl!4v1772014446381!5m2!1spl!2spl',
-    'zwirownia': 'https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d1159.623735720535!2d17.93918889835889!3d54.45856885545843!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNTTCsDI3JzMwLjgiTiAxN8KwNTYnMjMuNiJF!5e0!3m2!1spl!2spl!4v1772014836238!5m2!1spl!2spl',
-    'produkcja': 'https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2325.191095377212!2d18.50441907701699!3d54.3536040988834!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNTTCsDIxJzEzLjAiTiAxOMKwMzAnMjUuMiJF!5e0!3m2!1spl!2spl!4v1772014909087!5m2!1spl!2spl',
+    'siedziba': 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13916.586236673552!2d17.937869077022!3d54.455329091171784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46fdeb194b672c1f%3A0x692cefb32642af0f!2sBITUMINIUM%20SP%20Z%20O%20O!5e0!3m2!1spl!2spl!4v1772014446381!5m2!1spl!2spl',
+    'zwirownia': 'https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d9276.98988576428!2d17.93918889835889!3d54.45856885545843!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNTTCsDI3JzMwLjgiTiAxN8KwNTYnMjMuNiJF!5e0!3m2!1spl!2spl!4v1772014836238!5m2!1spl!2spl',
+    'produkcja': 'https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d4650.382190754424!2d18.50441907701699!3d54.3536040988834!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNTTCsDIxJzEzLjAiTiAxOMKwMzAnMjUuMiJF!5e0!3m2!1spl!2spl!4v1772014909087!5m2!1spl!2spl',
 };
 
 

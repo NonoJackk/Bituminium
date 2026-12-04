@@ -34,7 +34,7 @@
         class="fixed w-full z-50 transition-all duration-300 bg-gradient-to-b from-white/80 to-transparent text-white py-6">
         <div class="container mx-auto px-6 flex justify-between items-center">
             <a href="index.html" class="flex items-center">
-                <img src="Assets/Images/logo.webp" alt="Bituminium" class="h-8 w-auto object-contain">
+                <img src="Assets/Images/logo.png" alt="Bituminium" class="h-8 w-auto object-contain">
             </a>
 
             <!-- Desktop Menu -->
@@ -75,7 +75,7 @@
 
         <!-- Video Background -->
         <div class="absolute inset-0 w-full h-full z-0">
-            <video autoplay muted loop playsinline poster="Assets/Images/index_hero.webp" class="object-cover w-full h-full">
+            <video autoplay muted loop playsinline class="object-cover w-full h-full">
                 <source src="Assets/Video/Hero.mp4" type="video/mp4">
                 Twoja przeglądarka nie obsługuje wideo.
             </video>
@@ -180,7 +180,7 @@
 
                     <div class="relative w-full group cursor-pointer">
                         <a href="about.html" class="block relative z-10 overflow-hidden rounded-lg shadow-2xl">
-                            <img src="Assets/Images/index_lab.webp" alt="Inżynierowie w laboratorium"
+                            <img src="Assets/Images/lab1.webp" alt="Inżynierowie w laboratorium"
                                 class="w-full h-full object-cover transform transition duration-500 group-hover:scale-105 group-hover:brightness-90">
 
                             <div
@@ -208,7 +208,7 @@
         <!-- Dark Textured Background -->
         <div class="absolute inset-0 z-0 pointer-events-none">
             <!-- Ciemna tekstura asfaltu/betonu z niskim opacity -->
-            <img src="Assets/Images/index_asfalt.webp" class="w-full h-full object-cover opacity-[0.15] grayscale"
+            <img src="Assets/Images/asfalt.webp" class="w-full h-full object-cover opacity-[0.15] grayscale"
                 alt="Tekstura tła">
             <!-- Winieta na krawędziach dla lepszego efektu -->
             <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black opacity-80"></div>
@@ -223,23 +223,23 @@
                     technologiczną naszych usług.</p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
 
                 <!-- Service 1: Asfalt -->
                 <div class="service-card bg-white rounded-lg shadow-xl border-0 overflow-hidden group fade-in-section"
                     onclick="openServiceModal('asfalt')">
-                    <div class="h-48 overflow-hidden">
-                        <img src="Assets/Images/index_service_asfalt.webp" alt="Otaczarnia mas bitumicznych"
+                    <div class="h-48 md:h-64 overflow-hidden">
+                        <img src="Assets/Images/zakres_asfalt.webp" alt="Otaczarnia mas bitumicznych"
                             class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
                     </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold mb-3 text-brand-black">Produkcja Asfaltu</h3>
-                        <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                    <div class="p-6 md:p-8">
+                        <h3 class="text-xl md:text-2xl font-bold mb-3 text-brand-black">Produkcja Asfaltu</h3>
+                        <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4 md:mb-6">
                             Nowoczesna otaczarnia w Gdańsku. Produkujemy wysokiej jakości mieszanki mineralno-asfaltowe
                             dla dróg każdej kategorii.
                         </p>
                         <div
-                            class="text-brand-red text-sm font-semibold flex items-center gap-1 group-hover:gap-2 transition-all">
+                            class="text-brand-red text-sm md:text-base font-semibold flex items-center gap-1 group-hover:gap-2 transition-all">
                             Więcej <i class="fa-solid fa-arrow-right"></i>
                         </div>
                     </div>
@@ -248,58 +248,59 @@
                 <!-- Service 2: Nawierzchnie -->
                 <div class="service-card bg-white rounded-lg shadow-xl border-0 overflow-hidden group fade-in-section delay-100"
                     onclick="openServiceModal('nawierzchnie')">
-                    <div class="h-48 overflow-hidden">
-                        <img src="Assets/Images/index_service_laying.webp" alt="Rozściełacz asfaltu przy pracy"
-                            class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                    <div class="h-48 md:h-64 overflow-hidden">
+                        <img src="Assets/Images/zakres_nawierzchnia.webp" alt="Rozściełacz asfaltu przy pracy"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500"
+                            style="object-position: center 65%;">
                     </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold mb-3 text-brand-black">Układanie Nawierzchni</h3>
-                        <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                    <div class="p-6 md:p-8">
+                        <h3 class="text-xl md:text-2xl font-bold mb-3 text-brand-black">Układanie Nawierzchni</h3>
+                        <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4 md:mb-6">
                             Specjalistyczne brygady bitumiczne. Realizujemy autostrady, drogi lokalne oraz place
                             manewrowe z użyciem nowoczesnego sprzętu.
                         </p>
                         <div
-                            class="text-brand-red text-sm font-semibold flex items-center gap-1 group-hover:gap-2 transition-all">
+                            class="text-brand-red text-sm md:text-base font-semibold flex items-center gap-1 group-hover:gap-2 transition-all">
                             Więcej <i class="fa-solid fa-arrow-right"></i>
                         </div>
                     </div>
                 </div>
 
                 <!-- Service 3: Kruszywa -->
-                <div class="service-card bg-white rounded-lg shadow-xl border-0 overflow-hidden group fade-in-section delay-200"
+                <div class="service-card bg-white rounded-lg shadow-xl border-0 overflow-hidden group fade-in-section"
                     onclick="openServiceModal('kruszywa')">
-                    <div class="h-48 overflow-hidden">
-                        <img src="Assets/Images/index_service_dig.webp" alt="Kruszywo budowlane"
+                    <div class="h-48 md:h-64 overflow-hidden">
+                        <img src="Assets/Images/zakres_kruszywa.webp" alt="Kruszywo budowlane"
                             class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
                     </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold mb-3 text-brand-black">Eksploatacja Kruszyw</h3>
-                        <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                    <div class="p-6 md:p-8">
+                        <h3 class="text-xl md:text-2xl font-bold mb-3 text-brand-black">Eksploatacja Kruszyw</h3>
+                        <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4 md:mb-6">
                             Własne kopalnie. Wydobycie i uszlachetnianie kruszyw drogowych i budowlanych spełniających
                             normy PN-EN.
                         </p>
                         <div
-                            class="text-brand-red text-sm font-semibold flex items-center gap-1 group-hover:gap-2 transition-all">
+                            class="text-brand-red text-sm md:text-base font-semibold flex items-center gap-1 group-hover:gap-2 transition-all">
                             Więcej <i class="fa-solid fa-arrow-right"></i>
                         </div>
                     </div>
                 </div>
 
                 <!-- Service 4: Beton -->
-                <div class="service-card bg-white rounded-lg shadow-xl border-0 overflow-hidden group fade-in-section"
+                <div class="service-card bg-white rounded-lg shadow-xl border-0 overflow-hidden group fade-in-section delay-100"
                     onclick="openServiceModal('beton')">
-                    <div class="h-48 overflow-hidden">
-                        <img src="Assets/Images/index_service_beton.webp" alt="Betonowóz na budowie"
+                    <div class="h-48 md:h-64 overflow-hidden">
+                        <img src="Assets/Images/zakres_beton.webp" alt="Betonowóz na budowie"
                             class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
                     </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold mb-3 text-brand-black">Mieszanki Betonowe</h3>
-                        <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                    <div class="p-6 md:p-8">
+                        <h3 class="text-xl md:text-2xl font-bold mb-3 text-brand-black">Mieszanki Betonowe</h3>
+                        <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4 md:mb-6">
                             Produkcja betonu towarowego, drogowego i konstrukcyjnego. Gwarancja wytrzymałości i
                             stabilności parametrów.
                         </p>
                         <div
-                            class="text-brand-red text-sm font-semibold flex items-center gap-1 group-hover:gap-2 transition-all">
+                            class="text-brand-red text-sm md:text-base font-semibold flex items-center gap-1 group-hover:gap-2 transition-all">
                             Więcej <i class="fa-solid fa-arrow-right"></i>
                         </div>
                     </div>
@@ -380,7 +381,7 @@
             <div class="flex flex-wrap justify-center items-center gap-10 md:gap-16">
 
                 <div class="partner-logo flex items-center justify-center">
-                    <img src="Assets/Images/PG.webp" alt="Politechnika Gdańska"
+                    <img src="Assets/Images/PG.jpg" alt="Politechnika Gdańska"
                         class="h-16 md:h-24 w-auto grayscale hover:grayscale-0 transition duration-300 opacity-60 hover:opacity-100">
                 </div>
 
@@ -395,7 +396,7 @@
                 </div>
 
                 <div class="partner-logo flex items-center justify-center">
-                    <img src="Assets/Images/ZDPW.webp" alt="Zarząd Dróg Powiatowych w Wejherowie"
+                    <img src="Assets/Images/ZDPW.png" alt="Zarząd Dróg Powiatowych w Wejherowie"
                         class="h-16 md:h-24 w-auto grayscale hover:grayscale-0 transition duration-300 opacity-60 hover:opacity-100">
                 </div>
 
@@ -411,80 +412,87 @@
                 <p class="text-gray-600">Zapraszamy do współpracy przy inwestycjach w Gdańsku i okolicach.</p>
             </div>
 
-            <div class="flex flex-col lg:flex-row gap-12 max-w-6xl mx-auto">
-                <div class="lg:w-1/3 space-y-8">
-                    <div class="flex items-start">
-                        <div
-                            class="w-12 h-12 bg-brand-red text-white rounded flex items-center justify-center text-xl shrink-0">
-                            <i class="fa-solid fa-location-dot"></i>
-                        </div>
-                        <div class="ml-4">
-                            <h3 class="font-bold text-lg">Siedziba i Otaczarnia</h3>
-                            <p class="text-gray-600">ul. Przemysłowa 55<br>80-001 Gdańsk</p>
-                        </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                <!-- BOK / Zarząd -->
+                <div
+                    class="dept-card bg-white p-6 rounded-2xl shadow-md border border-gray-100 flex items-start gap-4 cursor-default">
+                    <div
+                        class="w-12 h-12 bg-gray-100 text-brand-red rounded-xl flex items-center justify-center text-xl shrink-0">
+                        <i class="fa-solid fa-building"></i>
                     </div>
-
-                    <div class="flex items-start">
-                        <div
-                            class="w-12 h-12 bg-brand-black text-white rounded flex items-center justify-center text-xl shrink-0">
-                            <i class="fa-solid fa-phone"></i>
-                        </div>
-                        <div class="ml-4">
-                            <h3 class="font-bold text-lg">Dział Sprzedaży</h3>
-                            <p class="text-gray-600">+48 500 123 456<br>Pon-Pt: 7:00 - 16:00</p>
-                        </div>
-                    </div>
-
-                    <div class="flex items-start">
-                        <div
-                            class="w-12 h-12 bg-brand-black text-white rounded flex items-center justify-center text-xl shrink-0">
-                            <i class="fa-solid fa-envelope"></i>
-                        </div>
-                        <div class="ml-4">
-                            <h3 class="font-bold text-lg">Email</h3>
-                            <p class="text-gray-600">biuro@budtech-gdansk.pl<br>lab@budtech-gdansk.pl</p>
+                    <div>
+                        <h3 class="font-bold text-lg text-brand-black mb-1">Biuro Obsługi Klienta / Inwestycje</h3>
+                        <p class="text-xs text-gray-500 uppercase tracking-wider mb-3">Zarząd i tematy ogólne</p>
+                        <div class="space-y-2 text-sm text-gray-600">
+                            <p class="flex items-start gap-2"><i
+                                    class="fa-solid fa-location-dot mt-1 text-gray-400"></i> ul. Przemysłowa 55,
+                                80-001 Gdańsk</p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-phone text-gray-400"></i> <a
+                                    href="tel:+48500123456" class="hover:text-brand-red transition">+48 500 123
+                                    456</a></p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-envelope text-gray-400"></i> <a
+                                    href="mailto:biuro@budtech.pl"
+                                    class="hover:text-brand-red transition">biuro@budtech.pl</a></p>
                         </div>
                     </div>
                 </div>
 
-                <div class="lg:w-2/3 bg-white p-8 rounded-lg shadow-lg">
-                    <form onsubmit="event.preventDefault(); alert('Wiadomość została wysłana (symulacja).');">
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Imię i Nazwisko</label>
-                                <input type="text"
-                                    class="w-full px-4 py-3 border border-gray-300 rounded focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red transition"
-                                    placeholder="Jan Kowalski">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Telefon</label>
-                                <input type="tel"
-                                    class="w-full px-4 py-3 border border-gray-300 rounded focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red transition"
-                                    placeholder="+48 ...">
-                            </div>
+                <!-- Dział Sprzedaży -->
+                <div
+                    class="dept-card bg-white p-6 rounded-2xl shadow-md border border-gray-100 flex items-start gap-4 cursor-default">
+                    <div
+                        class="w-12 h-12 bg-gray-100 text-brand-red rounded-xl flex items-center justify-center text-xl shrink-0">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg text-brand-black mb-1">Dział Sprzedaży</h3>
+                        <p class="text-xs text-gray-500 uppercase tracking-wider mb-3">Zakup kruszyw i mieszanek</p>
+                        <div class="space-y-2 text-sm text-gray-600">
+                            <p class="flex items-start gap-2"><i
+                                    class="fa-solid fa-location-dot mt-1 text-gray-400"></i> Kopalnia, ul.
+                                Przemysłowa 55, Gdańsk</p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-phone text-gray-400"></i> <a
+                                    href="tel:+48500123457" class="hover:text-brand-red transition">+48 500 123
+                                    457</a></p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-envelope text-gray-400"></i> <a
+                                    href="mailto:sprzedaz@budtech.pl"
+                                    class="hover:text-brand-red transition">sprzedaz@budtech.pl</a></p>
                         </div>
-                        <div class="mb-6">
-                            <label class="block text-sm font-medium text-gray-700 mb-2">Temat</label>
-                            <select
-                                class="w-full px-4 py-3 border border-gray-300 rounded focus:outline-none focus:border-brand-red transition">
-                                <option>Zapytanie o Mieszanki Asfaltowe</option>
-                                <option>Laboratorium</option>
-                                <option>Kruszywa</option>
-                                <option>Inne</option>
-                            </select>
-                        </div>
-                        <div class="mb-6">
-                            <label class="block text-sm font-medium text-gray-700 mb-2">Wiadomość</label>
-                            <textarea rows="4"
-                                class="w-full px-4 py-3 border border-gray-300 rounded focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red transition"
-                                placeholder="Opisz swoje zapotrzebowanie..."></textarea>
-                        </div>
-                        <button type="submit"
-                            class="w-full bg-brand-red hover:bg-brand-darkRed text-white font-bold py-4 rounded transition shadow-md">
-                            Wyślij Wiadomość
-                        </button>
-                    </form>
+                    </div>
                 </div>
+
+                <!-- Dział Wykonawstwa -->
+                <div
+                    class="dept-card bg-white p-6 rounded-2xl shadow-md border border-gray-100 flex items-start gap-4 cursor-default">
+                    <div
+                        class="w-12 h-12 bg-gray-100 text-brand-red rounded-xl flex items-center justify-center text-xl shrink-0">
+                        <i class="fa-solid fa-road-barrier"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg text-brand-black mb-1">Dział Wykonawstwa</h3>
+                        <p class="text-xs text-gray-500 uppercase tracking-wider mb-3">Usługi układania nawierzchni
+                        </p>
+                        <div class="space-y-2 text-sm text-gray-600">
+                            <p class="flex items-start gap-2"><i
+                                    class="fa-solid fa-location-dot mt-1 text-gray-400"></i> Baza Sprzętowa, Gdańsk
+                            </p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-phone text-gray-400"></i> <a
+                                    href="tel:+48500123458" class="hover:text-brand-red transition">+48 500 123
+                                    458</a></p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-envelope text-gray-400"></i> <a
+                                    href="mailto:wykonawstwo@budtech.pl"
+                                    class="hover:text-brand-red transition">wykonawstwo@budtech.pl</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 text-center">
+                <a href="contact.html#formularz"
+                    class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-brand-red hover:bg-brand-darkRed text-white font-bold rounded-xl transition shadow-lg hover:shadow-xl">
+                    <i class="fa-solid fa-envelope"></i>
+                    Napisz do nas
+                </a>
             </div>
         </div>
     </section>
@@ -497,7 +505,7 @@
                 <div
                     class="flex flex-col items-center md:items-start text-center md:text-left md:border-r border-gray-800 md:pr-8">
                     <a href="index.html" class="inline-block mb-2 bg-white rounded-lg p-2">
-                        <img src="Assets/Images/logo.webp" alt="Bituminium Sp. z o. o."
+                        <img src="Assets/Images/logo.png" alt="Bituminium Sp. z o. o."
                             class="h-8 w-auto object-contain">
                     </a>
                     <p class="text-gray-500 text-sm mb-6">Jakość. Technologia. Zaufanie.</p>
