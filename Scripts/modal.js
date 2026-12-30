@@ -3,7 +3,7 @@ const serviceDetails = {
     'asfalt': {
         title: "Produkcja Mieszanek Bitumicznych",
         icon: "fa-road",
-        coverImage: "https://images.unsplash.com/photo-1590240921869-7da2635a9f62?q=80&w=1000&auto=format&fit=crop",
+        coverImage: "Assets/Images/zakres_asfalt.webp",
         desc: "Nasza otaczarnia w Gdańsku to jeden z najnowocześniejszych zakładów na Pomorzu. Proces produkcji jest w pełni zautomatyzowany i sterowany komputerowo, co gwarantuje powtarzalność każdej partii materiału.",
         link: "service.html",
         features: [
@@ -14,16 +14,19 @@ const serviceDetails = {
             "Własny system dozowania dodatków uszlachetniających"
         ],
         images: [
-            "https://images.unsplash.com/photo-1590240921869-7da2635a9f62?q=80&w=400&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1625723044792-44de168af926?q=80&w=400&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1574360778004-633cb8e29202?q=80&w=400&auto=format&fit=crop"
+            "Assets/Images/otaczarnia.webp",
+            "Assets/Images/mieszanki_asfalt.webp",
+            "Assets/Images/asfalt_2.webp"
         ],
+        imagePositions: {
+            "Assets/Images/otaczarnia.webp": "center 20%"
+        },
         highlight: "Ścisła kontrola jakości każdej partii we współpracy z Politechniką Gdańską."
     },
     'nawierzchnie': {
         title: "Układanie Nawierzchni",
         icon: "fa-trowel-bricks",
-        coverImage: "https://images.unsplash.com/photo-1578844251758-2f71da645217?q=80&w=1000&auto=format&fit=crop",
+        coverImage: "Assets/Images/zakres_nawierzchnia.webp",
         desc: "Dysponujemy wyspecjalizowanymi brygadami bitumicznymi wyposażonymi w najnowszy sprzęt marek Vögele i Hamm. Realizujemy zlecenia od ścieżek rowerowych po autostrady.",
         link: "service.html",
         features: [
@@ -34,16 +37,18 @@ const serviceDetails = {
             "Logistyka transportu masy termosami (utrzymanie temperatury)"
         ],
         images: [
-            "https://images.unsplash.com/photo-1578844251758-2f71da645217?q=80&w=400&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1573075175646-10e3f2255746?q=80&w=400&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1518113262615-56041e204c32?q=80&w=400&auto=format&fit=crop"
+            "Assets/Images/roboty_bitumiczne.webp",
+            "Assets/Images/uslugi_ukladania.webp",
+            "Assets/Images/flota_rozkladarka.webp",
+            "Assets/Images/Realizacje/chmielno_4.webp",
+            "Assets/Images/Realizacje/czarlin_5.webp"
         ],
         highlight: "Gwarancja równości podłużnej i poprzecznej przewyższająca standardowe normy odbiorowe."
     },
     'kruszywa': {
-        title: "Eksploatacja i Przerób Kruszyw",
+        title: "Eksploatacja Kruszyw",
         icon: "fa-mountain",
-        coverImage: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1000&auto=format&fit=crop",
+        coverImage: "Assets/Images/zakres_kruszywa.webp",
         desc: "Posiadamy własne złoża kruszyw oraz nowoczesne zakłady przeróbcze. Dzięki temu jesteśmy niezależni od dostawców zewnętrznych i gwarantujemy ciągłość dostaw na budowy.",
         link: "service.html",
         features: [
@@ -54,16 +59,16 @@ const serviceDetails = {
             "Certyfikaty ZKP (Zakładowa Kontrola Produkcji)"
         ],
         images: [
-            "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=400&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1533240232013-44168051e59c?q=80&w=400&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1599708153386-4f4e15e87c06?q=80&w=400&auto=format&fit=crop"
+            "Assets/Images/kopalnie.webp",
+            "Assets/Images/onas_tlo.webp",
+            "Assets/Images/flota_koparka.webp"
         ],
         highlight: "Idealna czystość kruszyw dzięki wieloetapowemu procesowi płukania."
     },
     'beton': {
         title: "Mieszanki Betonowe",
         icon: "fa-cubes-stacked",
-        coverImage: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?q=80&w=1000&auto=format&fit=crop",
+        coverImage: "Assets/Images/beton.webp",
         desc: "Węzeł betoniarski przystosowany do obsługi dużych inwestycji infrastrukturalnych. Produkujemy betony towarowe, drogowe oraz specjalistyczne.",
         link: "service.html",
         features: [
@@ -74,9 +79,8 @@ const serviceDetails = {
             "Komputerowy system dozowania domieszek chemicznych"
         ],
         images: [
-            "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?q=80&w=400&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1558223637-230d5d552825?q=80&w=400&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1595846519845-68e298c2edd8?q=80&w=400&auto=format&fit=crop"
+            "Assets/Images/beton2.webp",
+            "Assets/Images/beton3.webp"
         ],
         highlight: "Możliwość produkcji betonu w warunkach zimowych (podgrzewane kruszywa i woda)."
     },
@@ -147,7 +151,9 @@ function openServiceModal(serviceId) {
 
     // Initial Main Image (Cover)
     const mainImage = document.getElementById('modal-main-image');
+    const getImagePosition = (src) => (data.imagePositions && data.imagePositions[src]) ? data.imagePositions[src] : 'center';
     mainImage.src = data.coverImage;
+    mainImage.style.objectPosition = getImagePosition(data.coverImage);
 
     // Features
     const list = document.getElementById('modal-features');
@@ -168,10 +174,11 @@ function openServiceModal(serviceId) {
 
         allImages.forEach(imgSrc => {
             const imgContainer = document.createElement('div');
+            const imgPosition = getImagePosition(imgSrc);
             // Zmniejszone kafelki (h-16 na mobile, h-20 na desktop)
             imgContainer.className = "rounded-lg overflow-hidden h-16 md:h-20 shadow-sm border border-gray-100 group cursor-pointer hover:ring-2 hover:ring-brand-red transition-all";
             imgContainer.innerHTML = `
-                        <img src="${imgSrc}" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500" alt="Galeria realizacji">
+                        <img src="${imgSrc}" style="object-position: ${imgPosition};" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500" alt="Galeria realizacji">
                     `;
 
             // Click Event to Swap Image
@@ -180,6 +187,7 @@ function openServiceModal(serviceId) {
                 mainImage.style.opacity = 0.5;
                 setTimeout(() => {
                     mainImage.src = imgSrc;
+                    mainImage.style.objectPosition = imgPosition;
                     mainImage.style.opacity = 1;
                 }, 150);
             };

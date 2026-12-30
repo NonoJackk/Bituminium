@@ -13,9 +13,11 @@ const galleryProjects = {
             "Czas realizacji robót bitumicznych: 3 miesiące"
         ],
         images: [
-            "https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?q=80&w=1000&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?q=80&w=1000&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1590240921869-7da2635a9f62?q=80&w=1000&auto=format&fit=crop"
+            "Assets/Images/Realizacje/czarlin_1.webp",
+            "Assets/Images/Realizacje/czarlin_2.webp",
+            "Assets/Images/Realizacje/czarlin_3.webp",
+            "Assets/Images/Realizacje/czarlin_4.webp",
+            "Assets/Images/Realizacje/czarlin_5.webp"
         ]
     },
     2: {
@@ -31,8 +33,11 @@ const galleryProjects = {
             "Technologia układania: Deskowa ze zbrojeniem rozproszonym"
         ],
         images: [
-            "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1000&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?q=80&w=1000&auto=format&fit=crop"
+            "Assets/Images/Realizacje/karnowski_1.webp",
+            "Assets/Images/Realizacje/karnowski_2.webp",
+            "Assets/Images/Realizacje/karnowski_3.webp",
+            "Assets/Images/Realizacje/karnowski_4.webp",
+            "Assets/Images/Realizacje/karnowski_5.webp"
         ]
     },
     3: {
@@ -66,8 +71,10 @@ const galleryProjects = {
             "Typ kluczowej mieszanki: SMA 11 PMB (polimeroasfalty)"
         ],
         images: [
-            "https://images.unsplash.com/photo-1590240921869-7da2635a9f62?q=80&w=1000&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?q=80&w=1000&auto=format&fit=crop"
+            "Assets/Images/Realizacje/chmielno_1.webp",
+            "Assets/Images/Realizacje/chmielno_2.webp",
+            "Assets/Images/Realizacje/chmielno_3.webp",
+            "Assets/Images/Realizacje/chmielno_4.webp"
         ]
     },
     5: {
